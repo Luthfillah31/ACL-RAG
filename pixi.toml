@@ -1,0 +1,11 @@
+[workspace]
+authors = ["Luthfi <luthfillahatar@gmail.com>"]
+channels = ["conda-forge"]
+name = "ACL-RAG"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.14.3,<3.15"
